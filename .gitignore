@@ -1,0 +1,12 @@
+.env.local
+.vscode
+.swc
+.next
+.vercel
+.history
+out
+dist
+build
+node_modules
+package-lock.json
+.htaccess
